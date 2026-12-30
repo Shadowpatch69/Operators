@@ -1,14 +1,16 @@
 
-# ordinal
-print(ord('a'))
-print(ord('a'))
+import sqlite3
 
-# character
-print(chr(67))
-print("😂")
+conn= sqlite3.connect("student.db")
+cursor= conn.cursor()
+cursor. execute(
+    """Create table users(
+    
+    id Integer Primary key,
+    name text
+    )
+    """
+)
+conn.commit()
 
-# \n=newline
-# \"=for writing quotes
-# \r=replaces
-print("hello \"hel\nlo\" ")
-print("Prabisha \rHello")
+conn.close()
